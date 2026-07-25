@@ -1,0 +1,5 @@
+# Local full-build configuration used for toolchain compatibility validation.
+ARCH=arm64
+CROSS_COMPILE=aarch64-linux-gnu-
+DEFCONFIG=gki_defconfig
+KCFLAGS=-Wno-error=dangling-pointer -Wno-dangling-pointer -Wno-error=format -Wno-format
